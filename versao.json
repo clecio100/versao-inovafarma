@@ -1,3 +1,7 @@
 {
-  "versao": "1.82.38"
+  "versao": "1.82.38",
+  "atualizador": {
+    "versao": "3.0.0",
+    "sha256": "2ba23b92a704687a1d0c70a99e20ff4d98f4e6ad11fdf85260501808273aba71"
+  }
 }
