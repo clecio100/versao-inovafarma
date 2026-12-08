@@ -40,4 +40,4 @@ Para publicar um atualizador novo:
 
 A primeira instalação do atualizador 3.0.0 em cada loja é manual: baixe o exe em
 [Releases](https://github.com/clecio100/versao-inovafarma/releases/tag/atualizador-v3.0.0)
-e coloque em `C:\InovaFarmatualizador.exe`.
+e coloque em `C:\InovaFarma\atualizador.exe`.
